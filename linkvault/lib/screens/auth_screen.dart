@@ -202,7 +202,7 @@ class _AuthScreenState extends ConsumerState<AuthScreen>
           ],
         ),
         child: ClipRRect(
-          borderRadius: BorderRadius.circular(24),
+          borderRadius: BorderRadius.circular(12),
           child: BackdropFilter(
             filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10),
             child: Container(
@@ -237,7 +237,7 @@ class _AuthScreenState extends ConsumerState<AuthScreen>
 
   Widget _buildFormPageView(AuthState authState, ThemeData theme) {
     return SizedBox(
-      height: _isLogin ? 450 : 600,
+      height: _isLogin ? 450 : 700,
       child: PageView(
         controller: _pageController,
         physics: const NeverScrollableScrollPhysics(),
